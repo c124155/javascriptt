@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <input type="text" placeholder="username" id="input"> 
+   <script>
+    let inputbox=document.getElementById("input");
+    console.log(inputbox.getAttribute("placeholder"));
+    inputbox.setAttribute("class","ca242")
+    console.log(inputbox);
+    
+  inputbox.removeAttribute("placeholder")
+  console.log(inputbox);
+
+let newel = document.createElement("div");
+
+newel.innerHTML = "<p> this the new element content</p>"
+
+document.body.appendChild(newel)
+
+newel.style.color = "green"
+
+console.log(newel);
+let menu = document.querySelector(".menue");
+//create new element
+let list = document.createElement("li");
+//new element value
+list.innerHTML= "<li>Calculas</li>"
+//add the new element in the previous list
+menu.appendChild(list)
+
+//another option you can use InsertAdjacenElement method with four different position
+menu.insertAdjacentElement("afterbegin",list)
+  //how to remove an element
+let re = document.getElementById("txt").remove();
+//another option
+re.remove();
+
+//selecting an element
+let oldpara = document.getElementById("txt");
+//create the new element
+let newpara = document.createElement("p");
+//create a content to the new paragraph
+newpara.innerHTML= "THis is the new text";
+
+oldpara.parentNode.replaceChild(newpara,oldpara)
+
+
+
+   </script>
+</body>
+</html>
